@@ -59,7 +59,7 @@ USD Coin, Wrapped Bitcoin, and more.
 
 ## 📷 Dashboard Preview
 
-![Crypto Dashboard Preview](./crypto-dashboard.png)
+![Crypto Dashboard Preview](./Crypto_Report.png)
 
 > *(If image doesn’t load, ensure the screenshot is uploaded in the same folder)*
 
